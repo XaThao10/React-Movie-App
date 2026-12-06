@@ -9,6 +9,7 @@ function CoverMovieItems({ id, title, category, image, coverImage, rating, descr
     <div
       className={`absolute inset-0 transition-opacity duration-700 ${active ? 'opacity-100' : 'pointer-events-none opacity-0'}`}
       aria-hidden={!active}
+      inert={!active}
     >
       <img src={coverImage || image} alt={title} className="size-full object-cover object-center" />
       <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 via-40% to-transparent" />
@@ -34,7 +35,6 @@ function CoverMovieItems({ id, title, category, image, coverImage, rating, descr
         <div className="mt-2 flex items-center gap-3">
           <button
             type="button"
-            tabIndex={active ? 0 : -1}
             className="flex cursor-pointer items-center gap-1.5 rounded-full bg-white px-6 py-3 text-sm font-semibold text-neutral-950 transition hover:bg-neutral-200"
           >
             <BsPlayFill className="text-lg" /> Watch Now

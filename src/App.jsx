@@ -1,4 +1,4 @@
-import { Routes, Route } from 'react-router';
+import { Routes, Route, Navigate } from 'react-router';
 import AllMovies from './pages/AllMovies';
 import NewMovie from './pages/NewMovies';
 import Favorites from './pages/Favorites';
@@ -11,6 +11,7 @@ function App() {
         <Route path="/" element={<AllMovies />} />
         <Route path="/new-movie" element={<NewMovie />} />
         <Route path="/favorites" element={<Favorites />} />
+        <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
     </Layout>
   );
