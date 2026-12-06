@@ -36,3 +36,11 @@ src/
   pages/         All Movies, New Movie, Favorites
   store/         Favorites context
 ```
+
+## Deploying to Netlify
+
+`netlify.toml` sets the build command (`npm run build`) and publish folder (`dist`).
+`public/_redirects` sends every path to `index.html`, so refreshing or linking straight to
+`/favorites` or `/new-movie` works instead of returning a 404.
+
+Add `VITE_FIREBASE_URL` under **Site configuration → Environment variables** before deploying.

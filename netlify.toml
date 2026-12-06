@@ -1,0 +1,8 @@
+# Netlify build settings for the Vite app.
+# Set VITE_FIREBASE_URL under Site configuration > Environment variables.
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
