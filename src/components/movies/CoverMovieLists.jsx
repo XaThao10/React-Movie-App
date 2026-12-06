@@ -24,7 +24,7 @@ function CoverMovieList({ movies }) {
 
   return (
     <section
-      className="relative aspect-[4/5] w-full overflow-hidden rounded-3xl bg-zinc-900 sm:aspect-[21/9]"
+      className="relative aspect-[4/5] w-full overflow-hidden rounded-3xl bg-neutral-900 sm:aspect-[21/9]"
       onMouseEnter={() => setPaused(true)}
       onMouseLeave={() => setPaused(false)}
       onKeyDown={(e) => {

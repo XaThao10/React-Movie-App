@@ -25,7 +25,7 @@ function FavoriteButton({ movie, className = '' }) {
       className={`grid size-10 shrink-0 cursor-pointer place-items-center rounded-full border transition-all active:scale-90 ${
         isFavorite
           ? 'border-accent bg-accent text-white hover:bg-accent/80'
-          : 'border-white/15 bg-white/5 text-zinc-200 hover:border-accent hover:text-accent'
+          : 'border-white/15 bg-white/5 text-neutral-200 hover:border-accent hover:text-accent'
       } ${className}`}
     >
       {isFavorite ? <BsHeartFill /> : <BsHeart />}

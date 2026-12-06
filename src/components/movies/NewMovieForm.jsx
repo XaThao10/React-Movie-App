@@ -2,12 +2,12 @@ import { useRef } from 'react';
 import { CATEGORIES } from '../../lib/categories';
 
 const inputClass =
-  'w-full rounded-xl border border-white/10 bg-zinc-950/60 px-4 py-3 text-zinc-100 placeholder:text-zinc-600 outline-none transition focus:border-accent focus:ring-4 focus:ring-accent/20';
+  'w-full rounded-xl border border-white/10 bg-neutral-950/60 px-4 py-3 text-neutral-100 placeholder:text-neutral-600 outline-none transition focus:border-accent focus:ring-4 focus:ring-accent/20';
 
 function Field({ label, htmlFor, children }) {
   return (
     <div className="flex flex-col gap-2">
-      <label htmlFor={htmlFor} className="text-sm font-medium text-zinc-300">
+      <label htmlFor={htmlFor} className="text-sm font-medium text-neutral-300">
         {label}
       </label>
       {children}
@@ -40,7 +40,7 @@ function NewMovieForm({ onAddMovies, submitting }) {
   return (
     <form
       onSubmit={submitHandler}
-      className="grid gap-5 rounded-3xl border border-white/5 bg-zinc-900/60 p-6 shadow-2xl sm:grid-cols-2 sm:p-8"
+      className="grid gap-5 rounded-3xl border border-white/5 bg-neutral-900/60 p-6 shadow-2xl sm:grid-cols-2 sm:p-8"
     >
       <Field label="Movie Title" htmlFor="title">
         <input type="text" required id="title" ref={titleInputRef} placeholder="e.g. Dune: Part Two" className={inputClass} />

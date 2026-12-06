@@ -33,7 +33,7 @@ function AllMovies() {
   }
 
   if (error) {
-    return <p className="py-20 text-center text-zinc-400">{error}</p>;
+    return <p className="py-20 text-center text-neutral-400">{error}</p>;
   }
 
   return (
@@ -56,7 +56,7 @@ function AllMovies() {
                 className={`shrink-0 cursor-pointer rounded-full border px-4 py-2 text-sm font-medium transition ${
                   activeCategory === category
                     ? 'border-accent bg-accent text-white shadow-lg shadow-accent/25'
-                    : 'border-white/10 text-zinc-300 hover:border-white/25 hover:text-white'
+                    : 'border-white/10 text-neutral-300 hover:border-white/25 hover:text-white'
                 }`}
               >
                 {category}
@@ -68,7 +68,7 @@ function AllMovies() {
         {filteredMovies.length > 0 ? (
           <MoviesList movies={filteredMovies} />
         ) : (
-          <p className="py-16 text-center text-zinc-500">No {activeCategory.toLowerCase()} movies yet.</p>
+          <p className="py-16 text-center text-neutral-500">No {activeCategory.toLowerCase()} movies yet.</p>
         )}
       </section>
     </div>

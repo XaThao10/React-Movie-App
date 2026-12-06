@@ -16,8 +16,8 @@ function Favorites() {
           <span className="grid size-14 place-items-center rounded-full bg-white/5 text-2xl text-accent">
             <BsHeart />
           </span>
-          <p className="text-zinc-400">No favorites, start adding!</p>
-          <Link to="/" className="rounded-full bg-white px-5 py-2.5 text-sm font-semibold text-zinc-950 transition hover:bg-zinc-200">
+          <p className="text-neutral-400">No favorites, start adding!</p>
+          <Link to="/" className="rounded-full bg-white px-5 py-2.5 text-sm font-semibold text-neutral-950 transition hover:bg-neutral-200">
             Browse movies
           </Link>
         </div>
